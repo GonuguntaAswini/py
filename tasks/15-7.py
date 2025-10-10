@@ -1,9 +1,0 @@
-a=19+6j
-b=3j
-print(a+b)
-print(a-b)
-print(a*b)
-print(a/b)
-print(a**b)
-print(a//b)
-print(a%b)
